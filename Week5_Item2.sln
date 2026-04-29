@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "Week5_Item2", "Week5_Item1\Week5_Item2.dtproj", "{D0CBF24D-9185-FF53-B607-877E2CEC748A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D0CBF24D-9185-FF53-B607-877E2CEC748A}.Development|Default.ActiveCfg = Development
+		{D0CBF24D-9185-FF53-B607-877E2CEC748A}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {889DF72E-A38F-48F5-A766-062ABDAF4255}
+	EndGlobalSection
+EndGlobal
